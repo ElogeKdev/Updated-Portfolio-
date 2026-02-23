@@ -1,0 +1,110 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — Mugisha Kayitare Eloge</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">MKE</a>
+  <ul class="nav-links">
+    <li><a href="about.html">About me</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="projects.html" class="active">Portfolio</a></li>
+    <li><a href="contact.html" class="btn-nav">Contact Me</a></li>
+  </ul>
+</nav>
+
+<div class="page-hero" style="display:flex;justify-content:space-between;align-items:flex-end">
+  <div>
+    <div class="page-label">What I've built</div>
+    <h1 class="page-title">My<br><span>Portfolio</span></h1>
+  </div>
+  <div class="hero-count">04</div>
+</div>
+
+<div class="filter-bar">
+  <button class="filter-btn active">All</button>
+  <button class="filter-btn">Full Stack</button>
+  <button class="filter-btn">Frontend</button>
+  <button class="filter-btn">Backend</button>
+</div>
+
+<section class="projects-section">
+  <div class="projects-grid">
+    <div class="project-card reveal">
+      <div class="project-arrow">↗</div>
+      <div class="project-img"><div class="project-img-placeholder">🚀</div><div class="project-img-num">01</div><div class="project-img-overlay"></div></div>
+      <div class="project-body">
+        <div class="project-meta"><span class="project-type">Full Stack</span><span class="project-year">2024</span></div>
+        <h3 class="project-title">Project Alpha</h3>
+        <p class="project-desc">A full-stack web application with real-time data synchronization, JWT authentication, and a sleek dashboard interface.</p>
+        <div class="project-stack"><span class="tech-tag">React</span><span class="tech-tag">Node.js</span><span class="tech-tag">PostgreSQL</span><span class="tech-tag">Socket.io</span></div>
+        <div class="project-links"><a href="#" class="project-link primary">Live Demo</a><a href="#" class="project-link">GitHub</a></div>
+      </div>
+    </div>
+    <div class="project-card reveal">
+      <div class="project-arrow">↗</div>
+      <div class="project-img"><div class="project-img-placeholder">🛒</div><div class="project-img-num">02</div><div class="project-img-overlay"></div></div>
+      <div class="project-body">
+        <div class="project-meta"><span class="project-type">Full Stack</span><span class="project-year">2024</span></div>
+        <h3 class="project-title">Project Beta</h3>
+        <p class="project-desc">An e-commerce platform with Stripe payment integration, inventory management, and a fully responsive design system.</p>
+        <div class="project-stack"><span class="tech-tag">Next.js</span><span class="tech-tag">Stripe</span><span class="tech-tag">MongoDB</span><span class="tech-tag">Tailwind</span></div>
+        <div class="project-links"><a href="#" class="project-link primary">Live Demo</a><a href="#" class="project-link">GitHub</a></div>
+      </div>
+    </div>
+    <div class="project-card reveal">
+      <div class="project-arrow">↗</div>
+      <div class="project-img"><div class="project-img-placeholder">⚡</div><div class="project-img-num">03</div><div class="project-img-overlay"></div></div>
+      <div class="project-body">
+        <div class="project-meta"><span class="project-type">Backend / API</span><span class="project-year">2023</span></div>
+        <h3 class="project-title">Project Gamma</h3>
+        <p class="project-desc">A RESTful API service with JWT auth, rate limiting, Redis caching, and comprehensive Swagger documentation.</p>
+        <div class="project-stack"><span class="tech-tag">Python</span><span class="tech-tag">Django</span><span class="tech-tag">Redis</span><span class="tech-tag">Docker</span></div>
+        <div class="project-links"><a href="#" class="project-link primary">Live Demo</a><a href="#" class="project-link">GitHub</a></div>
+      </div>
+    </div>
+    <div class="project-card reveal">
+      <div class="project-arrow">↗</div>
+      <div class="project-img"><div class="project-img-placeholder">🛠</div><div class="project-img-num">04</div><div class="project-img-overlay"></div></div>
+      <div class="project-body">
+        <div class="project-meta"><span class="project-type">Frontend</span><span class="project-year">2023</span></div>
+        <h3 class="project-title">Project Delta</h3>
+        <p class="project-desc">A developer productivity tool that automates workflows through intelligent task orchestration and CI/CD pipeline automation.</p>
+        <div class="project-stack"><span class="tech-tag">TypeScript</span><span class="tech-tag">React</span><span class="tech-tag">GitHub Actions</span></div>
+        <div class="project-links"><a href="#" class="project-link primary">Live Demo</a><a href="#" class="project-link">GitHub</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand"><span class="logo">MKE</span><p>Christian · Developer · Designer<br>based in Kigali, Rwanda.<br>Building with purpose and precision.</p></div>
+    <div class="footer-col"><h4>Navigate</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Me</a></li><li><a href="skills.html">Skills</a></li><li><a href="projects.html">Portfolio</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div class="footer-col"><h4>Contact</h4><ul><li><a href="mailto:eloge@example.com">eloge@example.com</a></li><li><a href="#">GitHub</a></li><li><a href="#">LinkedIn</a></li></ul></div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Mugisha Kayitare Eloge. All rights reserved.</p>
+    <div class="footer-socials"><a href="#">@</a><a href="#">GH</a><a href="#">LI</a></div>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach((e, i) => { if (e.isIntersecting) setTimeout(() => e.target.classList.add('visible'), i * 100); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
